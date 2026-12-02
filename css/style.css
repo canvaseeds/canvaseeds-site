@@ -403,6 +403,11 @@ a {
   font-weight: 700;
 }
 
+.event-status {
+  color: var(--main-dark);
+  font-size: 1.125em;
+}
+
 .news-category,
 .blog-category {
   display: inline-block;
