@@ -1,0 +1,25 @@
+# ローカルの環境変数と認証情報
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+
+# エディタ・AIツールの個人設定
+/.vscode/
+/.idea/
+/.claude/settings.local.json
+/CLAUDE.local.md
+
+# ローカル作業用の下書きとCMS書き出し
+/drafts/
+/cms-data.js
+/cms-data (*).js
+
+# OSとエディタが作成するファイル
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
